@@ -2,7 +2,7 @@
 Document Classifier Module
 
 Classifies document type using rule-based keyword detection.
-Supports: Quotation, Statement of Work (SOW), and Contract documents.
+Supports: Quotation, Statement of Work (SOW), and Contract documents. 
 """
 
 import re
